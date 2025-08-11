@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="theme-switch-wrapper">
+        <label class="theme-switch" for="checkbox">
+            <input type="checkbox" id="checkbox" />
+            <div class="slider round"></div>
+        </label>
+    </div>
+    <div class="container">
+        <h1>Fitness Tracker</h1>
+        <form id="activity-form">
+            <select id="exercise-name" required>
+                <option value="">--Select Exercise--</option>
+                <option value="Running">Running</option>
+                <option value="Cycling">Cycling</option>
+                <option value="Swimming">Swimming</option>
+                <option value="Weightlifting">Weightlifting</option>
+                <option value="Yoga">Yoga</option>
+            </select>
+            <select id="subcategory" required>
+                <option value="">--Select Subcategory--</option>
+            </select>
+            <select id="duration" required>
+                <option value="">--Select Duration--</option>
+                <option value="15">15 minutes</option>
+                <option value="30">30 minutes</option>
+                <option value="45">45 minutes</option>
+                <option value="60">60 minutes</option>
+                <option value="90">90 minutes</option>
+            </select>
+            <button type="submit">Add Activity</button>
+        </form>
+        <ul id="activity-list"></ul>
+        <div class="summary">
+            <p>Total Duration: <span id="total-duration">0</span> minutes</p>
+            <p>Total Calories: <span id="total-calories">0</span></p>
+        </div>
+        <div class="chart-container">
+            <canvas id="activity-chart"></canvas>
+        </div>
+        <button id="complete-session">Complete Session</button>
+    </div>
+    <div id="toast"></div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
